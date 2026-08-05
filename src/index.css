@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+
+html{
+  scroll-behavior:smooth;
+}
+
+
+body{
+  overflow-x:hidden;
+
+  background:
+  radial-gradient(
+    circle at top,
+    #0f172a,
+    #020617
+  );
+
+  color:white;
+
+  font-family:"Inter", sans-serif;
+}
+
+
+/* Heading Font */
+
+h1,
+h2,
+h3,
+h4{
+  font-family:"Space Grotesk", sans-serif;
+}
+
+
+/* Custom Selection */
+
+::selection{
+  background:#38bdf8;
+  color:#020617;
+}
